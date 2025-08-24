@@ -1,0 +1,25 @@
+/* Primary stylesheet for the San Joaquin Valley Town Hall website
+   Author: Your Name */
+.content {
+    background-color: blu; /* "blu" is not a valid color value. It should be "blue". */
+    color: white;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+footer {
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
